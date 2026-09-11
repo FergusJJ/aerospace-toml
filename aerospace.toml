@@ -25,8 +25,24 @@ if.app-id = 'com.apple.iphonesimulator'
 run = ['layout tiling', 'move-node-to-workspace 2']
 
 [[on-window-detected]]
+if.app-id = 'com.google.android.studio'
+run = 'move-node-to-workspace 2'
+
+[[on-window-detected]]
 if.app-id = 'com.google.Chrome'
 run = 'move-node-to-workspace 3'
+
+[[on-window-detected]]
+if.app-id = 'com.electron.blink'
+run = 'move-node-to-workspace 4'
+
+[[on-window-detected]]
+if.app-id = 'com.jetbrains.datagrip'
+run = 'move-node-to-workspace 8'
+
+[[on-window-detected]]
+if.app-id = 'com.spotify.client'
+run = 'move-node-to-workspace 9'
 
 ###
 
